@@ -1,0 +1,68 @@
+@media (max-width:400px) {
+   body{
+      margin: 0;
+   }
+
+   nav{
+      max-width: 400px;
+      width: 100%;
+      margin: auto;
+      /* background-color: rgb(153, 214, 12); */
+   }
+
+div{
+      gap: 10px;
+}
+
+div button{
+
+width: 50px;
+ height: 20px; 
+font-size: 11px;
+
+}
+section{
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+height: auto;
+
+    
+}
+
+.text{
+  padding-left: 20px;
+  width: 55%;
+   margin-left: 0;
+ text-align: left;
+ padding: 20px;
+}
+    img{
+       margin-right: 10px;
+    width: 50%;
+    height: auto;
+}
+
+
+footer{
+    display: flex;
+     flex-direction:column;
+   gap: 20px;
+     align-items: center;
+      justify-content:center;
+      height:auto;
+      padding: 20px 0;
+}
+.one ,.two , .three {
+
+   width: 90%;
+  max-width:275px;
+height:auto;
+     border-radius: 40px;
+
+}
+
+
+
+}

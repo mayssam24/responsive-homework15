@@ -1,0 +1,60 @@
+@media (min-width: 401px) and (max-width: 800px) {
+
+  body{
+    margin: 0;
+  }
+  nav{
+    max-width: 800px;
+    width: 100%;
+    /* background-color: aqua; */
+
+  }
+
+
+
+section{
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+height: auto;
+  
+}
+
+
+.text{
+  padding-left: 20px;
+  width: 55%;
+   margin-left: 0;
+ text-align: left;
+ padding: 20px;
+ font-size: large;
+}
+
+    img{
+       margin-right: 10px;
+    width: 40%;
+    height: auto;
+}
+
+
+footer{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+     align-items: center;
+      justify-content:center;
+      height:auto;
+      padding: 20px 0;
+}
+
+.one ,.two , .three {
+
+   width: 90%;
+  max-width:275px;
+height:auto;
+     border-radius: 40px;
+
+}
+
+}
